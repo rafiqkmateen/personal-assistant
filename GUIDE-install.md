@@ -45,7 +45,7 @@ This copy of the app is plain. It does not come with anyone's own things:
 
 ## Step 1: Start the setup
 
-1. Find the setup file in your Downloads folder. It is named `Personal-Assistant-Setup-1.1.0.exe`.
+1. Find the setup file in your Downloads folder. It is named `Personal-Assistant-Setup-1.1.1.exe`.
 2. Double-click it.
 3. Windows may show a blue box that says "Windows protected your PC". Click **More info**, then **Run anyway**. This happens because the setup is not sold in a store.
 
