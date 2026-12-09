@@ -66,6 +66,7 @@ You need a Windows 10 or Windows 11 laptop, an internet connection, a microphone
 - While the microphone is on, Chrome's own speech recognition also listens as a fallback, and Chrome sends that audio to Google.
 - WhatsApp is linked through Baileys, an unofficial library that WhatsApp does not endorse.
 - Online services (the AI makers and the optional ones) need your own accounts and may cost money.
+- The web search's spare browser is a large download that can fail on a network whose IPv6 does not work, whatever the internet connection (the download tool tries IPv6 first and gives up after 5 seconds). Setup retries with IPv4 only; web search still works with a Tavily key either way.
 - Your own voice is a large download: the voice program, then a voice model of about 6 GB on the first start.
 - The first start also downloads about 460 MB for speech recognition.
 
