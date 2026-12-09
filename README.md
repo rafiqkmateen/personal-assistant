@@ -10,7 +10,7 @@ Designed and directed by Rafiq, built with Claude.
 
 ## What it does
 
-- Answers by voice or text, using Claude, Gemini or both. You choose which answers first.
+- Answers by voice or text, using Claude, Gemini, ChatGPT, Grok, DeepSeek or Muse, one or several. You choose which answers first.
 - Speaks in your own voice, made on the laptop from a short recording, or with an ElevenLabs voice.
 - Gives you sections you tick during setup: money, research, system tools, sports, news, local films, drone and video editing, calendar, tasks and WhatsApp.
 - **WhatsApp:** shows incoming messages, translates them to English and sends your reply in the contact's language. It never sends a contact a message by itself; the only messages it sends on its own are the morning brief and update notices, to the number you choose.
@@ -38,7 +38,7 @@ The full walkthrough is in the [installation guide](GUIDE-install.md).
 | Interface | A page opened in Google Chrome, connected over a local WebSocket |
 | Speech to text | faster-whisper, running on the laptop, with Chrome's speech recognition as a fallback |
 | Own voice | OmniVoice, running on the laptop |
-| AI | Claude and Gemini, called with your own keys |
+| AI | Claude, Gemini, ChatGPT, Grok, DeepSeek and Muse, called with your own keys |
 | WhatsApp bridge | A small Node.js program using the Baileys library, listening on `127.0.0.1` only |
 | Network Doctor | A separate program written in Go |
 | Keys | Saved in Windows Credential Manager |
@@ -47,7 +47,7 @@ Safety by design: an AI reply can only trigger actions on a fixed list (search, 
 
 ## How it is tested
 
-The code lives in a private repository with an automated test suite of more than 300 test files, more than 90 of them for the installer. The tests are not part of this download.
+The code lives in a private repository with an automated test suite of more than 300 test files, more than 100 of them for the installer. The tests are not part of this download.
 
 ## How to run it
 
@@ -65,7 +65,7 @@ You need a Windows 10 or Windows 11 laptop, an internet connection, a microphone
 - The money cards that show figures work with Webull only.
 - While the microphone is on, Chrome's own speech recognition also listens as a fallback, and Chrome sends that audio to Google.
 - WhatsApp is linked through Baileys, an unofficial library that WhatsApp does not endorse.
-- Online services (Claude, Gemini and the optional ones) need your own accounts and may cost money.
+- Online services (the AI makers and the optional ones) need your own accounts and may cost money.
 - Your own voice is a large download: the voice program, then a voice model of about 6 GB on the first start.
 - The first start also downloads about 460 MB for speech recognition.
 
