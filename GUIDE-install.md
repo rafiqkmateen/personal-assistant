@@ -26,7 +26,7 @@ The setup page shows this same list on its step 4, made from what you tick. Only
 - For In Theaters or Coming Soon: the cinema you go to, and Google Chrome on this computer; for Coming Soon also your cinema's Coming Soon page's web address.
 - For Reverse Engineer: Google Chrome on this computer. Nothing to get for taking a program apart: Setup downloads Ghidra and Java, both free, from their makers after the install (about 775 MB). Reading a program needs the internet once.
 - For Mission Planner: a DJI drone (the flight file is made for DJI).
-- For DRS Companion: DaVinci Resolve Studio 21.2 or newer (paid). Setup downloads Companion 0.4.11 (about 3 MB) and Companion fetches ffmpeg (about 169 MB) after this page. The page shows Companion's notice (see "Sections that can be added") at the top of this list.
+- For DRS Companion: DaVinci Resolve Studio 21.2 or newer (paid). Setup downloads Companion 0.4.16 (about 3 MB) and Companion fetches ffmpeg (about 169 MB) after this page. The page shows Companion's notice (see "Sections that can be added") at the top of this list.
 - For Adobe Premiere Pro: Adobe Premiere Pro on this computer.
 - For the calendar: your calendar's secret address (from Google Calendar's settings), or, to add events, Google's key file (a service account's .json file).
 - For WhatsApp: your phone, to link WhatsApp when the assistant first starts.
@@ -45,7 +45,7 @@ This copy of the app is plain. It does not come with anyone's own things:
 
 ## Step 1: Start the setup
 
-1. Find the setup file in your Downloads folder. It is named `Personal-Assistant-Setup-1.0.17.exe`.
+1. Find the setup file in your Downloads folder. It is named `Personal-Assistant-Setup-1.0.18.exe`.
 2. Double-click it.
 3. Windows may show a blue box that says "Windows protected your PC". Click **More info**, then **Run anyway**. This happens because the setup is not sold in a store.
 
@@ -78,7 +78,7 @@ A second window opens and shows a list of steps. It checks your laptop for the f
 
 If you already have these programs, this step is quick.
 
-If you ticked DRS Companion, this window then downloads Companion 0.4.11 (about 3 MB), checks it against its published fingerprint and runs its setup without questions. Companion's setup also fetches ffmpeg (about 169 MB) if it is not there, and Python (about 33 MB) if none is found, so this can take several minutes with nothing moving on screen. The window says how it went, and says it again at the end.
+If you ticked DRS Companion, this window then downloads Companion 0.4.16 (about 3 MB), checks it against its published fingerprint and runs its setup without questions. Companion's setup also fetches ffmpeg (about 169 MB) if it is not there, and Python (about 33 MB) if none is found, so this can take several minutes with nothing moving on screen. The window says how it went, and says it again at the end.
 
 
 ## Step 5: Connect and finish
@@ -200,6 +200,8 @@ If you are installing over a copy made by a much older setup file, which kept ke
 
 ## Step 6: Finish
 
+The setup's text window waits at the end and says **"Press Enter to close this window"**. Read what it says, then press **Enter**. That is normal and happens every time (a silent setup never waits).
+
 When the setup is done, it says **"The personal assistant is installed."** It also puts an icon with your assistant's name on your desktop and in the Start menu, showing the assistant's own picture. If you install over an earlier copy, the existing icon gets the new picture (Windows may take a moment to show it). Click **Finish**.
 
 ![The last page, with your assistant saying hello once your choices are saved](images/step8-done.png)
@@ -256,6 +258,7 @@ Double-clicking the setup file again also works: it sees the app is already ther
     **You need DaVinci Resolve Studio 21.2 or newer, the paid version. With the free or an older version, Companion cannot be used.**
 
     - Windows 10 or 11, 64-bit (tried only on Windows 11), with Chrome or Edge.
+    - An RTX 5070 or better graphics card is recommended, not required. Tried on an RTX 5070 Ti (12 GB) and an RTX 4060 (8 GB); on the 4060, Resolve stopped with its graphics error 702.
     - The setup file is not signed, so Windows may warn you.
     - Resolve has sometimes crashed while closing after being used with Companion.
     - If you use Companion to close Resolve and it is still open after 60 seconds, it is forced closed. Your project is saved first.
@@ -263,7 +266,7 @@ Double-clicking the setup file again also works: it sees the app is already ther
     - Tried with only one color file (LUT).
     - Companion goes online to check for a newer version of itself. You can switch that off.
 
-    When DRS Companion is ticked, the setup (or **Settings**, after **Save**) downloads only Companion 0.4.11 (about 3 MB) from its own release page, runs it only when it matches its published fingerprint, and runs its setup without questions, with its Desktop icon ticked. Companion's setup then fetches ffmpeg (about 169 MB) if it is not there, and Python (about 33 MB) only if no Python it can use is found. A Companion of the same or a newer version is left untouched. While Companion is open it is not updated: close it first.
+    When DRS Companion is ticked, the setup (or **Settings**, after **Save**) downloads only Companion 0.4.16 (about 3 MB) from its own release page, runs it only when it matches its published fingerprint, and runs its setup without questions, with its Desktop icon ticked. Companion's setup then fetches ffmpeg (about 169 MB) if it is not there, and Python (about 33 MB) only if no Python it can use is found. A Companion of the same or a newer version is left untouched. While Companion is open it is not updated: close it first.
   - **Adobe Premiere Pro** opens Adobe Premiere Pro, a paid program you install yourself.
 - **System Applications** shows only the items you ticked on the setup page. The typed questions ask whether you want it (skipping keeps it on), and then show all its items.
 - Tick them on the setup page, or answer yes when the typed questions ask. To change your ticks later, open **Settings**.
@@ -302,7 +305,7 @@ DRS Companion stays too, with its icons and the Python it may have put in. It is
 | The setup says no web browser could show the setup page | Nothing was installed. Install a web browser (for example Microsoft Edge or Google Chrome), choose it in Windows **Settings**, **Apps**, **Default apps**, then press **Install** again. |
 | The setup says it could not start its setup page (Windows PowerShell did not start) | Nothing was installed. Press **Install** to try again. If it happens again, restart the laptop and run the setup file again. |
 | The setup stops with a red message | Read what it says to try. Check your internet. Run the setup file again. It keeps your settings. |
-| The setup says the web search's browser could not be downloaded | Setup tried three times and went on; everything else is set up. This is usually the internet connection. With a Tavily key, web searches still work while Tavily does. Without one, they do not work until the browser is downloaded. Run the setup file again: it tries the download again and keeps your settings. |
+| The setup says the web search's browser could not be downloaded | Setup tried three times and went on; everything else is set up. This is usually the internet connection. With a Tavily key, web searches still work while Tavily does. Without one, they do not work until the browser is downloaded. Run the setup file again: it tries the download again and keeps your settings. On some laptops it fails every time. This browser is only the spare: with a Tavily key saved, you can leave it, and searches work while Tavily does. |
 | "Windows protected your PC" | Click **More info**, then **Run anyway**. |
 | The setup says Chrome is not installed | Install Chrome from google.com/chrome, or let the setup install it when it asks. |
 | The assistant's page does not open | Wait one minute. Then double-click your assistant's icon again. |
