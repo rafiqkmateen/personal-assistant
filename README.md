@@ -24,7 +24,7 @@ Designed and directed by Rafiq, built with Claude.
 
 ## Setting it up
 
-A seven-step page asks for a name, your city, what it should do, what to have ready, your keys, backdrops and a final check.
+An eight-step page asks for a name and an icon (a head or a robot), your city, which AIs to use, what it should do, what to have ready, your keys, backdrops and a final check.
 
 ![The setup page: choosing what the assistant does](images/step3-what-it-does.png)
 

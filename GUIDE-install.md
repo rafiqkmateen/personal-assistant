@@ -7,7 +7,7 @@ You do not need to type any commands. You only click buttons and answer question
 ## What you need before you start
 
 - A Windows 10 or Windows 11 laptop.
-- Free space on the laptop for the app and the free programs it needs. Your own voice needs the voice program, which is a large download: on a test laptop that already had the free programs, the app with the voice program took about 9 GB.
+- Free space on the laptop for the app and the free programs it needs. Your own voice needs the voice program, which is a large download that Setup installs by itself when you tick Voice and keep your own voice: on a test laptop that already had the free programs, the app with the voice program took about 9 GB.
 - An internet connection. The setup downloads some free programs.
 - A microphone and speakers, or a headset.
 - Some time. On that test laptop it took about half an hour, most of it answering the questions.
@@ -15,7 +15,7 @@ You do not need to type any commands. You only click buttons and answer question
 
 ### Have these ready
 
-The setup page shows this same list on its step 4, made from what you tick. Only your AI key is needed to start; the rest can be skipped. You do not type any of them in on this step: you press **Install**, and the page opens again at **Connect**, with the boxes for them.
+The setup page shows this same list on its step 5, made from what you tick. Only your AI key is needed to start; the rest can be skipped. You do not type any of them in on this step: you press **Install**, and the page opens again at **Connect**, with the boxes for them.
 
 - A key for each AI you use: Claude from console.anthropic.com, Gemini from aistudio.google.com, ChatGPT from platform.openai.com, Grok from console.x.ai, DeepSeek from platform.deepseek.com, Muse from dev.meta.ai.
 - Optional: a web search key (Tavily, from tavily.com), so searches run quietly; without it each search opens DuckDuckGo in a browser window.
@@ -30,7 +30,7 @@ The setup page shows this same list on its step 4, made from what you tick. Only
 - For Adobe Premiere Pro: Adobe Premiere Pro on this computer.
 - For the calendar: your calendar's secret address (from Google Calendar's settings), or, to add events, Google's key file (a service account's .json file).
 - For WhatsApp: your phone, to link WhatsApp when the assistant first starts.
-- For your own voice: a .wav recording of 10 to 30 seconds of someone speaking clearly, and its exact words, and a yes to the voice program (a large download; it is not a second voice) when the Setup window offers it. For the online voice: an ElevenLabs key and voice id.
+- For your own voice: a .wav recording of 10 to 30 seconds of someone speaking clearly, and its exact words. Setup then installs the voice program (a large download; it is not a second voice) by itself, with no question. For the online voice: an ElevenLabs key and voice id.
 - Optional, for your own voice: an ElevenLabs key as a backup that speaks only if your own voice can't.
 - Optional, for the backdrops behind Home, each section you tick, and Calendar, Tasks and WhatsApp if ticked: a photo (.jpg, .jpeg, .png or .webp) or a video (.mp4, .mov, .mkv, .webm, .avi or .m4v) for each, 4 GB at most. A video is cut to its first 30 seconds and plays without sound; a photo becomes a still. Each keeps its own shape: Setup never cuts or enlarges it, and only makes a very large one smaller (to fit 3840 by 2160 behind Home and the sections, 1920 by 1920 behind Calendar, Tasks and WhatsApp). On the screen it fills the screen, and only what does not fit is trimmed, evenly from both sides (one centred cut).
 
@@ -45,7 +45,7 @@ This copy of the app is plain. It does not come with anyone's own things:
 
 ## Step 1: Start the setup
 
-1. Find the setup file in your Downloads folder. It is named `Personal-Assistant-Setup-1.1.1.exe`.
+1. Find the setup file in your Downloads folder. It is named `Personal-Assistant-Setup-1.1.3.exe`.
 2. Double-click it.
 3. Windows may show a blue box that says "Windows protected your PC". Click **More info**, then **Run anyway**. This happens because the setup is not sold in a store.
 
@@ -61,7 +61,7 @@ Nothing is copied or downloaded yet. First a small window opens and the setup pa
 
 ## Step 3: Choose what you want, and read what to have ready
 
-**The setup page opens in your web browser.** It runs on your own laptop only. Its first four steps come before anything is installed (they are described under "The setup page's steps" below): **Name**, **Your city**, **What it does** and **Have these ready**. On **Have these ready**, tick **I have read this list**, then press **Install**. Your choices are kept and the setup window starts copying files.
+**The setup page opens in your web browser.** It runs on your own laptop only. Its first five steps come before anything is installed (they are described under "The setup page's steps" below): **Name**, **Your city**, **Your AIs**, **What it does** and **Have these ready**. On **Have these ready**, tick **I have read this list**, then press **Install**. Your choices are kept and the setup window starts copying files.
 
 If you close the page or its small window before pressing **Install**, or leave the page alone for 30 minutes (it then closes by itself), nothing is installed and nothing on your laptop is changed, also when an earlier copy is installed: the setup window says which it was, and **Install** opens the page again with the choices you made. If you are installing over an earlier copy, the page starts with your earlier choices. Choices you made in a setup you left unfinished come back the next time, unless you have since pressed **Finish** or saved in **Settings**: then the page starts from what you saved.
 
@@ -83,19 +83,20 @@ If you ticked DRS Companion, this window then downloads the latest Companion (ab
 
 ## Step 5: Connect and finish
 
-**The setup page opens again in your web browser**, at its **Connect** step, with the choices you made before the install. **Have these ready** is not shown again. Work through **Connect** and **Backdrops** and press **Finish** on the last step. You can still go back to the first three steps from the list on the left.
+**The setup page opens again in your web browser**, at its **Connect** step, with the choices you made before the install. **Have these ready** is not shown again. Work through **Connect** and **Backdrops** and press **Finish** on the last step. You can still go back to the first four steps from the list on the left.
 
 ### The setup page's steps
 
-It has seven steps. Steps 1 to 4 come before the install (Step 3 above); steps 5 to 7 come after it.
+It has eight steps. Steps 1 to 5 come before the install (Step 3 above); steps 6 to 8 come after it.
 
-1. **Name.** The name you already gave, shown as it is. If you are installing over an earlier copy, this step also tells you about keys you need to type again.
+1. **Name.** The name you already gave, shown as it is. If you are installing over an earlier copy, this step also tells you about keys you need to type again. Under the name, pick the **Icon**: **Head** (the usual one) or **Robot**. It changes your Desktop, Start menu and Settings icons and the icon on the app's own tab and window, and you can change it later in **Settings**.
 2. **Your city.** Start typing and pick your city from the list. The page shows what it found, including your screens, and your first name, units, clock and languages as Windows has them; check each one. You can correct them, and each screen's name and size.
-3. **What it does.** Tick the sections and the single items you want. You can add your own web pages as buttons, and sections of your own. A section holds up to six items; there is no limit on sections, and when they are more than your screen holds, the app's menu scrolls. **Take everything as it is** ticks every section. **Stock Portfolio Status** needs both Webull accounts ticked. **IBKR Tracker** opens your Interactive Brokers page and shows no figures. Under **Everyday tools**, tick Calendar, Tasks, WhatsApp or Voice if you want them; all four start unticked. Setup asks what each ticked one needs. An unticked tool is turned off in the app: Calendar, Tasks and WhatsApp are not in its menu, and with Voice unticked the answers are written, not spoken, and the voice program is not started. Unticking one later in **Settings** keeps what you saved for it (the folder, calendar name, number or voice), so ticking it again brings it back as it was.
-4. **Have these ready.** A list of what to have at hand for what you ticked, such as a key for each AI you use. Get those things now, so you are not stopped halfway. Only your AI key is needed to start; the rest can be skipped. Tick **I have read this list**: **Install** works only once it is ticked. This is the only place the list is shown. If you go back and change your ticks, the list changes and you tick it again. **Download this list** (the blue button under "Click here to keep a copy of this list.") saves it as a text file with your downloads (it does not print it) and keeps your ticks, so you can stop, gather the things and run Setup again later. The line under it says your ticks are saved; Setup cannot tell whether the file was kept, so if no file came, press the button again. The file holds no keys.
-5. **Connect.** Tick every AI you use: Claude, Gemini, ChatGPT, Grok, DeepSeek or Muse (Meta's AI), one or more. Each one you tick gets its own key box; **Where to get it** shows how to get that key. ChatGPT, Grok, DeepSeek and Muse are paid by use: each needs credit or a card on its maker's website before its key works. If you tick two or more, the page asks **Which one answers first?** To use another one for a while, say or type "switch to" and its name: "switch to Gemini", "switch to ChatGPT", "switch to Grok", "switch to DeepSeek", "switch to Muse", "switch to Claude" (Haiku) or "switch to Sonnet"; after 5 minutes with no message, the one that answers first is back. If you do not tick Claude, the page says that looking at your screen needs a Claude key. The page then asks only what your ticks need. For the voice made on your laptop, pick your recording with the file button and type its words, or pick the text file (see "Which voice" below). For **Sports Teams** it first asks for your sports key (optional), then which leagues to follow (six at most) and one team in each: NFL, MLB, NBA and NHL teams are built in; the WNBA and soccer teams are listed from the league's table on Highlightly, with your key. If a list cannot be read, it says why and offers **Try again**. Teams picked at an earlier setup are found again by name and shown ticked; one that cannot be found is listed to pick again and stays saved until you do.
-6. **Backdrops.** First an optional photo for your assistant, then a photo or a video behind each place, or plain; you can leave everything as it is (see "Backdrops" below).
-7. **Finish.** Check your answers; each row you can change has a **Change** button (the name was given in the Setup window). Press **Finish**. Your AI keys are checked then; if one is refused, nothing is saved and the page tells you which. This can take up to two minutes, because your city's local newspapers and a things-to-do page are looked up. It is not stuck.
+3. **Your AIs.** Tick every AI you use: Claude, Gemini, ChatGPT, Grok, DeepSeek or Muse (Meta's AI), one or more. **Next** works only once at least one is ticked. You type their keys later, on **Connect**, after the install. If you tick two or more, the page asks **Which one answers first?** To use another one for a while, say or type "switch to" and its name: "switch to Gemini", "switch to ChatGPT", "switch to Grok", "switch to DeepSeek", "switch to Muse", "switch to Claude" (Haiku) or "switch to Sonnet"; after 5 minutes with no message, the one that answers first is back. If you do not tick Claude, the page says that looking at your screen needs a Claude key. ChatGPT, Grok, DeepSeek and Muse are paid by use: each needs credit or a card on its maker's website before its key works.
+4. **What it does.** Tick the sections and the single items you want. You can add your own web pages as buttons, and sections of your own. Under **AI**, **Claude Usage** is offered only when Claude is ticked on **Your AIs**, and **Gemini Usage** only when Gemini is ticked; ChatGPT, Grok, DeepSeek and Muse have no usage card of their own, as what they cost is counted in the one shared total. With neither Claude nor Gemini ticked, the **AI** section is not offered, and unticking an AI later takes its usage card off. A section holds up to six items; there is no limit on sections, and when they are more than your screen holds, the app's menu scrolls. **Take everything as it is** ticks every section. **Stock Portfolio Status** needs both Webull accounts ticked. **IBKR Tracker** opens your Interactive Brokers page and shows no figures. Under **Everyday tools**, tick Calendar, Tasks, WhatsApp or Voice if you want them; all four start unticked. Setup asks what each ticked one needs. With Voice ticked and your own voice picked, Setup installs the voice program by itself near the end of the install, with no question (see "Which voice" below). An unticked tool is turned off in the app: Calendar, Tasks and WhatsApp are not in its menu, and with Voice unticked the answers are written, not spoken, and the voice program is not started. Unticking one later in **Settings** keeps what you saved for it (the folder, calendar name, number or voice), so ticking it again brings it back as it was.
+5. **Have these ready.** A list of what to have at hand for what you ticked, such as a key for each AI you ticked on **Your AIs**. Get those things now, so you are not stopped halfway. Only your AI key is needed to start; the rest can be skipped. Tick **I have read this list**: **Install** works only once it is ticked. This is the only place the list is shown. If you go back and change your ticks, the list changes and you tick it again. **Download this list** (the blue button under "Click here to keep a copy of this list.") saves it as a text file with your downloads (it does not print it) and keeps your ticks, so you can stop, gather the things and run Setup again later. The line under it says your ticks are saved; Setup cannot tell whether the file was kept, so if no file came, press the button again. The file holds no keys.
+6. **Connect.** Each AI you ticked on **Your AIs** gets its own key box; **Where to get it** shows how to get that key. At least one ticked AI needs its key, typed here or saved before (on a rerun or in **Settings**); the others can wait. Until one has it, **Next** here (and **Finish**, or **Save** in Settings) goes no further and says: Type a key for at least one AI you ticked (with their names), or use one saved before. Without a key the assistant stops at start with "No AI key yet". To change which AIs you use, go back to **Your AIs**. The page then asks only what your ticks need. For the voice made on your laptop, pick your recording with the file button and type its words, or pick the text file (see "Which voice" below). For **Sports Teams** it first asks for your sports key (optional), then which leagues to follow (six at most) and one team in each: NFL, MLB, NBA and NHL teams are built in; the WNBA and soccer teams are listed from the league's table on Highlightly, with your key. If a list cannot be read, it says why and offers **Try again**. Teams picked at an earlier setup are found again by name and shown ticked; one that cannot be found is listed to pick again and stays saved until you do.
+7. **Backdrops.** First an optional photo for your assistant, then a photo or a video behind each place, or plain; you can leave everything as it is (see "Backdrops" below).
+8. **Finish.** Check your answers; each row you can change has a **Change** button (the name was given in the Setup window; your AIs' **Change** goes back to **Your AIs**, their keys' to **Connect**). Press **Finish**. As on **Connect**, it needs one ticked AI with a key typed or saved before. Your AI keys are checked then; if one is refused, nothing is saved and the page tells you which. This can take up to two minutes, because your city's local newspapers and a things-to-do page are looked up. It is not stuck.
 
 The last screen says what was found and set up, and what is still to add. To add or change anything later, open **Settings** (see "How to change your answers or keys later").
 
@@ -105,15 +106,15 @@ The pictures below show each step with made-up answers.
 
 ![Step 2, Your city, with your name, units, clock and screens below it](images/step2-city.png)
 
-![Step 3, What it does: sections and items to tick](images/step3-what-it-does.png)
+![Step 4, What it does: sections and items to tick](images/step3-what-it-does.png)
 
-![Step 4, Have these ready](images/step4-have-ready.png)
+![Step 5, Have these ready](images/step4-have-ready.png)
 
-![Step 4, the Download this list button under the list](images/step4-download-button.png)
+![Step 5, the Download this list button under the list](images/step4-download-button.png)
 
-![Step 6, Backdrops: one choice for each place](images/step6-backdrops.png)
+![Step 7, Backdrops: one choice for each place](images/step6-backdrops.png)
 
-![Step 7, Finish: your answers, each with a Change button](images/step7-finish.png)
+![Step 8, Finish: your answers, each with a Change button](images/step7-finish.png)
 
 ### Backdrops
 
@@ -142,7 +143,7 @@ If you are not sure, type **skip**. When an answer is shown in square brackets, 
 
 The setup asks you to type one of two words:
 
-- **local** makes the voice on your own laptop from a sample recording you provide. It needs the voice program, a large download. The voice program is not a second voice: it is what makes your recording speak. At the end, the Setup window asks "If you picked your own voice, it needs the voice program on this computer (a large download). It is not a second voice. Install it now?" Answer yes if you picked your own voice. When the voice program is already on this computer, Setup does not ask again and keeps it as it is. The first time the assistant starts after that, the voice program also downloads its voice model from the internet (about 6 GB), and replies are not spoken until it is done and loaded. The words still show on screen. The voice model is for non-commercial use only. Use your own voice, or a voice you have permission to copy.
+- **local** makes the voice on your own laptop from a sample recording you provide. It needs the voice program, a large download. The voice program is not a second voice: it is what makes your recording speak. When Voice is ticked and you picked your own voice, Setup installs the voice program by itself, with no question, near the end of the install. When the voice program is already on this computer, Setup keeps it as it is. With the online voice, or with Voice unticked, it is not installed. Ticking Voice later in **Settings** does not install it (Settings asks nothing about it): run Setup again, with Voice ticked and your own voice picked, to install it. The first time the assistant starts after that, the voice program also downloads its voice model from the internet (about 6 GB), and replies are not spoken until it is done and loaded. The words still show on screen. The voice model is for non-commercial use only. Use your own voice, or a voice you have permission to copy.
 - **elevenlabs** uses the online ElevenLabs service. It needs an ElevenLabs key, which the setup asks for right after this question. It also asks for an ElevenLabs voice id, which picks the voice; skip it for a standard voice.
 
 For **local**, which is also what you get if you skip the question, have two files ready:
@@ -162,7 +163,7 @@ Some parts of the app use online services. Each service gives you a "key". A key
 
 The setup page asks only for the keys your ticks need, on its **Connect** step. The typed questions ask for each key by name, one at a time.
 
-- **Anthropic key** (for Claude) **or another AI's key.** One AI key lets the assistant understand you and answer; you can give more than one. Without any AI key, it can listen but cannot answer questions. Looking at your screen ("look at my screen") needs the Anthropic key: only Claude reads pictures. City News puts its headlines into English and sums up the day only with an Anthropic key, and a cinema page with no film list built in needs one to be read. The page asks for the key of each AI you tick.
+- **Anthropic key** (for Claude) **or another AI's key.** One AI key lets the assistant understand you and answer; you can give more than one. Without any AI key, it can listen but cannot answer questions. Looking at your screen ("look at my screen") needs the Anthropic key: only Claude reads pictures. City News puts its headlines into English and sums up the day only with an Anthropic key, and a cinema page with no film list built in needs one to be read. The page asks for the key of each AI you tick on **Your AIs**, and goes past **Connect** only once at least one of them has its key, typed or saved before.
 - **Gemini, OpenAI (ChatGPT), xAI (Grok), DeepSeek and Meta (Muse) keys.** Optional; each lets that AI answer you. Get them at aistudio.google.com, platform.openai.com, console.x.ai, platform.deepseek.com and dev.meta.ai. ChatGPT, Grok, DeepSeek and Muse are paid by use: add credit or a card on that website first, or the key is refused. If a Grok key is refused, check the key's permissions in the xAI console.
 - **ElevenLabs key and voice id.** Needed if the online ElevenLabs voice is the one you use: on the page when you pick **An online voice** under Voice. With your own voice, they are an optional backup (see "Which voice" above).
 - **Google Calendar secret address.** Optional. Lets the assistant read your calendar. In Google Calendar: **Settings**, click your calendar, **Integrate calendar**, copy **Secret address in iCal format**. For more than one calendar, put commas between the addresses. The page asks for it when you tick Calendar and choose to read it, or to read it and add events, in a box titled "Secret addresses of calendars to show (yours can go here too)"; under the box it says how many addresses are saved, for example "2 addresses saved" (never the addresses themselves).
@@ -191,7 +192,7 @@ Good to know:
 - Your keys are locked in Windows' own safe place for passwords. They are never saved in a plain file.
 - The setup never asks for your passwords. If a site needs you to sign in, you sign in yourself in Chrome.
 
-![The Connect step: tick your AI, then type its key; the key stays hidden](images/step5-connect.png)
+![The Connect step: type the key of an AI you ticked; the key stays hidden](images/step5-connect.png)
 
 WhatsApp is optional. If you want it, you link your phone the same way you link WhatsApp on a computer. WhatsApp does not endorse the add-on used here and could limit your account for using it.
 
@@ -203,7 +204,7 @@ If you are installing over a copy made by a much older setup file, which kept ke
 
 The setup's text window waits at the end and says **"Press Enter to close this window"**. Read what it says, then press **Enter**. That is normal and happens every time (a silent setup never waits).
 
-When the setup is done, it says **"The personal assistant is installed."** It also puts an icon with your assistant's name on your desktop and in the Start menu, showing the assistant's own picture. If you install over an earlier copy, the existing icon gets the new picture (Windows may take a moment to show it). Click **Finish**.
+When the setup is done, it says **"The personal assistant is installed."** It also puts an icon with your assistant's name on your desktop and in the Start menu, showing the assistant's own picture (the head, or the robot if you picked it). If you install over an earlier copy, the existing icon gets the new picture (Windows may take a moment to show it). Click **Finish**.
 
 ![The last page, with your assistant saying hello once your choices are saved](images/step8-done.png)
 
@@ -235,7 +236,8 @@ Inside it are `voice\personal-voice` (your own voice's recording and its words) 
 Open **Settings**: in the Start menu, click your assistant's name followed by **Settings** (for example **Nova Settings**), or click **SETTINGS** next to the stop button on the assistant's own page. A small window opens, and the setup page opens in your browser, filled with what you saved. It has the same steps as at setup, except **Have these ready**, which is shown only once, at the start of setup.
 
 - **Add or remove** sections and single items, your own included, and change your own web pages and sections.
-- **Change your answers**: your city, your screens, the questions on **Connect**, and the backdrops.
+- **Change your answers**: your city, your screens, your AIs, the questions on **Connect**, and the backdrops. As at setup, **Save** needs at least one ticked AI with its key, typed or saved before.
+- **Voice**: ticking Voice here turns it on in the app, but Settings asks nothing and never installs the voice program. If your own voice needs it, run Setup again with Voice ticked (see "Which voice").
 - **More about you, and your to-do folder** (on the **Your city** step): how it addresses you, other names it answers to, ways its name is misheard, and your to-do folder. Each one is optional. A box you empty keeps what was saved.
 - **Keys.** A key already saved says **Saved** in its box; it is never shown. Leave the box empty to keep it, or type a new one to replace it.
 - Anything you do not touch stays exactly as it was, backdrops too.
@@ -246,7 +248,7 @@ Double-clicking the setup file again also works: it sees the app is already ther
 
 ## Sections that can be added
 
-- **AI** shows usage cards. Each shows what the assistant itself used and what it cost, with a button that opens the maker's own page for your plan limits. The Claude Usage card also has a **Restart Claude** button when the Claude app is on your laptop.
+- **AI** shows usage cards: **Claude Usage** if Claude is one of your AIs, **Gemini Usage** if Gemini is (the other AIs have no card; what they cost is in the shared total). Each shows what the assistant itself used and what it cost, with a button that opens the maker's own page for your plan limits. The Claude Usage card also has a **Restart Claude** button when the Claude app is on your laptop.
 - **Stock Portfolio Status** adds up your two Webull accounts only. Interactive Brokers is not included; **IBKR Tracker** is a button to your Interactive Brokers page. Money items are offered only where the app has a connection or a key (Webull); for any other broker, use its own website or app.
 - **Network Doctor** comes ready to use; there is nothing to install. The program is not signed, so Windows may warn about it. The setup does not set up its weekly speed check or its background alerts, so those parts of the card stay empty.
 - **Reverse Engineer** reads websites straight away. To read a program it needs the internet once. To take a program apart it also needs two free programs, Ghidra 12.1.4 and a Java 21 JDK. When Reverse Engineer is ticked, the setup downloads both from their makers after the page (about 775 MB), checks each against the maker's published fingerprint, and puts them in the `tools` folder of your Windows user folder; one already there is left as it is. If a download fails, the setup says which one is missing and goes on; open **Settings** and press **Save** to try again. Ticking Reverse Engineer later in **Settings** downloads them too. The card tells you when they are missing.
