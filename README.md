@@ -48,13 +48,15 @@ Safety by design: an AI reply can only trigger actions on a fixed list (search, 
 
 The setup's code lives in a private repository with an automated test suite of more than 180 test files. The tests are not part of this download.
 
+Setup 1.7.1 holds the same program files as 1.7.0; only its built-in guide and troubleshooting pages changed. That was checked by comparing the two files. 1.7.1 itself was not installed or run.
+
 On January 1, 2027, a script installed Setup 1.7.0 on one Windows laptop, as a second copy beside an existing one and with no AI key. It installed, started as far as its "No AI key yet" message, and uninstalled; its folder was gone afterwards and the other copy was unchanged. Not tested on 1.7.0: updating an older copy, Setup's folder page, the Backdrops, Finish and Done steps of the setup page, the assistant's home page, and a live AI answer.
 
 ## How to run it
 
 You need a Windows 10 or Windows 11 laptop, an internet connection, a microphone and speakers, and a key for at least one AI.
 
-1. Download the setup file, `Personal-Assistant-Setup-1.7.0.exe`, from this repository's Releases page.
+1. Download the setup file, `Personal-Assistant-Setup-1.7.1.exe`, from this repository's Releases page.
 2. Double-click it. Windows may say "Windows protected your PC", because the setup is not signed: choose **More info**, then **Run anyway**.
 3. Follow the setup window and the setup page. It installs for your own Windows account, and Setup itself does not ask for administrator rights. If Python 3.14, Node.js or Google Chrome is missing, it asks before installing them, and their installers may ask you to allow that.
 
